@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"
+   <title>CAFENA COFFEE</title>
+   
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" 
+integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+<!navbar starts>
+
+   <nav class="navbar sm:navbar-expand bg-5 ">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">CAFENA COFFEE</a>
+    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>
+    <br>
+     <br> 
+     <br>
+    <dialog class="drawer drawer-end" id="navbarNav" aria-labelledby="navbarNavLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarNavLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#menu">Menu</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about us">About us</a>
+          </li>
+
+        </ul>
+      </div>
+    </dialog>
+  </div>
+</nav>
+
+<!navbar ends>
+
+<section class="hero">
+    <div class="hero-content">
+
+        <h4>WELCOME TO CAFENA COFFEE</h4>
+
+        <h1>Start Your Day With<br>
+            A Perfect Cup Of Coffee
+        </h1>
+
+        <p>
+            Enjoy delicious coffee, fresh breakfast
+            and a relaxing atmosphere.
+            Experience the taste of happiness with us.
+        </p>
+
+        <a href="#menu" class="hero-btn">
+            EXPLORE OUR MENU
+        </a>
+
+    </div>
+</section>
+  
+<section class="why-choose">
+
+    <h2>WHY CHOOSE CAFENA COFFEE</h2>
+
+    <p class="section-description">
+        Experience the perfect combination of quality coffee,
+        delicious meals and excellent customer service.
+    </p>
+
+    <div class="cards-container">
+
+        <!-- CARD ONE -->
+        <div class="coffee-card">
+            <img src="drip coffee.jpg" alt="Fresh coffee">
+
+            <div class="card-content">
+                <h3>Quality Coffee</h3>
+
+                <p>
+                    Enjoy freshly prepared coffee made from
+                    carefully selected coffee beans.
+                    Every cup gives you a wonderful experience.
+                </p>
+
+                <a href="#menu" class="card-btn">Learn More</a>
+            </div>
+        </div>
+
+        <!-- CARD TWO -->
+        <div class="coffee-card">
+            <img src="fresh tea.jpg" alt="Fresh tea">
+
+            <div class="card-content">
+                <h3>Delicious Breakfast</h3>
+
+                <p>
+                    Start your morning with fresh and delicious
+                    breakfast meals prepared with care
+                    to make your day special.
+                </p>
+
+                <a href="#menu" class="card-btn">Cafena Menu</a>
+            </div>
+        </div>
+
+        <!-- CARD THREE -->
+        <div class="coffee-card">
+            <img src="certified-italian-cappuccino.webp" alt="Coffee service">
+
+            <div class="card-content">
+                <h3>Excellent Service</h3>
+
+                <p>
+                    Our friendly staff provide excellent
+                    customer care in a comfortable and
+                    welcoming environment.
+                </p>
+
+                <a href="#about us" class="card-btn">About Cafena</a>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+  
+
+
+<!cards end>
+<! MENU>
+
+<section class="menu-section" id="menu">
+
+    <div class="menu-heading">
+        <h2>OUR SPECIAL MENU</h2>
+        <p>Discover delicious coffee, refreshing drinks and tasty meals.</p>
+    </div>
+
+    <!-- MENU CATEGORY BUTTONS -->
+    <div class="menu-categories">
+        <a href="#coffee">Coffee</a>
+        <a href="#tea">Tea</a>
+        <a href="#breakfast">Breakfast</a>
+        <a href="#snacks">Snacks</a>
+    </div>
+
+    <!-- COFFEE MENU -->
+    <h3 class="category-title" id="coffee">Coffee</h3>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="black coffee.jpg" alt="Fresh black coffee">
+            <div class="menu-info">
+                <h4>Black Coffee</h4>
+                <p>Freshly brewed coffee with a rich aroma.</p>
+                <span class="price">UGX 5,000</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="certified-italian-cappuccino.webp" alt="Cappuccino">
+            <div class="menu-info">
+                <h4>Cappuccino</h4>
+                <p>Rich espresso topped with creamy milk foam.</p>
+                <span class="price">UGX 8,000</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="Royal-milk-tea-recipe.jpg" alt="Milk coffee">
+            <div class="menu-info">
+                <h4>Milk Coffee</h4>
+                <p>A smooth and delicious coffee with fresh milk.</p>
+                <span class="price">UGX 7,000</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- TEA MENU -->
+    <h3 class="category-title" id="tea">Tea</h3>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="B-1-Black.webp" alt="Black tea">
+            <div class="menu-info">
+                <h4>Black Tea</h4>
+                <p>Freshly prepared tea for a refreshing break.</p>
+                <span class="price">UGX 4,000</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="k_Photo_Recipes_2023-12-milk-tea_milk-tea-587.jpg" alt="Milk tea">
+            <div class="menu-info">
+                <h4>Milk Tea</h4>
+                <p>Warm tea blended with creamy fresh milk.</p>
+                <span class="price">UGX 5,000</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- BREAKFAST MENU -->
+    <h3 class="category-title" id="breakfast">Breakfast</h3>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="images (1).jpg" alt="Breakfast meal">
+            <div class="menu-info">
+                <h4>English Breakfast</h4>
+                <p>A tasty breakfast served fresh every morning.</p>
+                <span class="price">UGX 15,000</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="Pancakes-SQ.webp" alt="Pancakes">
+            <div class="menu-info">
+                <h4>Pancakes</h4>
+                <p>Soft and delicious pancakes for your morning.</p>
+                <span class="price">UGX 10,000</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- SNACKS MENU -->
+    <h3 class="category-title" id="snacks">Snacks</h3>
+
+    <div class="menu-container">
+
+        <div class="menu-card">
+            <img src="Homemade-Croissants-1.jpg" alt="Croissant">
+            <div class="menu-info">
+                <h4>Croissant</h4>
+                <p>Fresh and crispy pastry for a light snack.</p>
+                <span class="price">UGX 6,000</span>
+            </div>
+        </div>
+
+        <div class="menu-card">
+            <img src="Chicken-Club-Sandwich_FT25_280733_EC_1202_5.jpg" alt="Sandwich">
+            <div class="menu-info">
+                <h4>Sandwich</h4>
+                <p>A delicious sandwich prepared with fresh ingredients.</p>
+                <span class="price">UGX 8,000</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<section class="menu-section" id="about us">
+     <div class="menu-heading">
+       
+      <h2> ABOUT CAFENA COFFEE</h2>
+
+    <p class="section-description">
+        We are located in the heart of Masaka, Cafena coffee is where great coffee meets good vibes. We serve fresh and perfectly brewed coffee made from the Ugandaz finest beans.
+    </p>
+    </div>
+
+     <div class="menu-container">
+
+        <div class="menu-card">
+        
+            <div class="menu-info">
+                <h4>LOCATION</h4>
+                <p>MASAKA CITY</p>
+                <p>ELGIN SWEET</p>
+                <p>3KM ALONG KAMPALA ROAD</p>
+            </div>
+        </div>
+
+        <div class="menu-card">
+        
+            <div class="menu-info">
+                <h4>CONTACT</h4>
+                <p>Telno:07712755984</p>
+                <p>Email:cafenacoffee@gmail.com</p>
+            </div>
+        </div>
+         <div class="menu-card">
+        
+            <div class="menu-info">
+                <h4>SOCIAL MEDIA PLATFORMS</h4>
+                <p>instagram:@cafenacoffee</p>
+               <p>tiktok:@cafenacoffee</p>
+               <p>facebook:@cafenacoffee</p> 
+            </div>
+        </div>
+
+    </div>
+</section>
+  
+
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" 
+integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+
+<section class="contact-section" id="contact">
+    <h2>CONTACT US</h2>
+    <p>We would love to hear from you.</p>
+
+    <form id="contactForm">
+        <label for="name">Full Name</label>
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <label for="message">Your Message</label>
+        <textarea id="message"
+                  placeholder="Write your message"
+                  required></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+
+
+
+
+
+
+
+
+<!footer>
+
+
+
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- BRAND INFORMATION -->
+        <div class="footer-column">
+            <h3>CAFENA COFFEE</h3>
+            <p>
+                Enjoy quality coffee, delicious breakfast
+                and excellent customer service.
+                Your perfect place to relax and refresh.
+            </p>
+        </div>
+
+        <!-- CONTACT INFORMATION -->
+        <div class="footer-column">
+            <h4>CONTACT US</h4>
+
+    <p>
+        <a href="tel:+2567712755984">Tel:07712755984</a>
+    </p>
+
+            <p>
+                 <a href="mailto:cafenacoffee@gmail.com">Email:cafenacoffee@gmail.com</a>
+            
+            </p>
+        </div>
+
+        <!-- SOCIAL MEDIA -->
+        <div class="footer-column">
+            <h4>FOLLOW US</h4>
+
+            <p>
+               <a href="https://instagram.com/cafenacoffee" target="blank">Instagram:@cafenacoffee</a>  
+            </p>
+            <p>
+               <a href="https://tiktok.com/@cafenacoffee"target="blank">TikTok: @cafenacoffe</a> 
+            </p>
+
+            <p>
+                <a href="https://facebook.com/cafenacoffee"target="blank">Facebook: @cafenacoffee</a>
+               
+            </p>
+        </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="footer-bottom">
+        <p>
+            &copy; 2026 CAFENA COFFEE.
+            All Rights Reserved.
+        </p>
+        <p>Made with love for coffee lovers </p>
+    </div>
+
+</footer>
+<script src="script.js"></script>
+  
+</body>
+</html>
